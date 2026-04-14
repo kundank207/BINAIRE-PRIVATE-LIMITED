@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Movie App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="auth">
+        <h2>Login</h2>
+        <input type="text" placeholder="Email"><br><br>
+        <input type="password" placeholder="Password"><br><br>
+
+        <button onclick="login()">Login</button>
+        <button onclick="login()">Continue as Guest</button>
+    </div>
+
+    <div id="app" style="display:none;">
+
+        <h1>Movie App</h1>
+
+        <div id="navbar">
+            <button onclick="filterCategory('all')">Home</button>
+            <button onclick="filterCategory('show')">TV Shows</button>
+            <button onclick="filterCategory('movie')">Movies</button>
+        </div>
+
+
+        <input type="text" id="search" placeholder="Search by name, id, year...">
+
+      
+        <h2>Top Show</h2>
+        <div id="topShow"></div>
+
+       
+        <div id="movies"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,40 @@
+body {
+    font-family: Arial;
+    text-align: center;
+}
+
+#auth {
+    margin-top: 100px;
+}
+
+input {
+    padding: 5px;
+    width: 200px;
+}
+
+button {
+    padding: 5px 10px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+#navbar button {
+    margin: 10px;
+}
+
+#movies {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.movie {
+    border: 1px solid #ccc;
+    margin: 10px;
+    padding: 10px;
+    width: 150px;
+}
+
+.movie img {
+    width: 100%;
+}
